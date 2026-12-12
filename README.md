@@ -19,8 +19,6 @@ The study evaluates a modular UiPath pipeline for small businesses that rely on 
 | Estimated operational cost reduction | Up to 88.6% |
 | Evaluation scale | Five datasets, 300–3,000 transactions |
 
-These are findings from the peer-reviewed paper, not newly generated benchmarks.
-
 ## Architecture and workflow
 
 ```mermaid
