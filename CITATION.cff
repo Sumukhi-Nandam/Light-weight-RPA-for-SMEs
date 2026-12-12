@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these research materials, please cite the associated article."
+title: "Lightweight RPA for SMEs: Research Companion"
+authors:
+  - family-names: Nandam
+    given-names: Sumukhi
+  - family-names: Paternina-Arboleda
+    given-names: Carlos D.
+repository-code: "https://github.com/Sumukhi-Nandam/Light-weight-RPA-for-SMEs"
+preferred-citation:
+  type: article
+  title: "A Lightweight Robotic Process Automation Framework for Financial Analytics in Spreadsheet-Centric SMEs"
+  authors:
+    - family-names: Nandam
+      given-names: Sumukhi
+    - family-names: Paternina-Arboleda
+      given-names: Carlos D.
+  journal: Information
+  year: 2026
+  volume: 17
+  issue: 5
+  article-number: 468
+  doi: 10.3390/info17050468
