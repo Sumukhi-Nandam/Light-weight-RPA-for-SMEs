@@ -31,15 +31,15 @@ flowchart LR
 
 The original study uses UiPath Studio, Excel and Microsoft 365 integration. The manuscript describes the full workflow and experimental methodology.
 
-## Companion materials
+## Dataset and figures
 
 - [Dataset field definitions](data/README.md)
 - [Citation metadata](CITATION.cff)
 
-The sample workbook, selected workflow screenshots and research figures are prepared for upload. Executable UiPath XAML files, project dependencies and the complete experimental datasets are not distributed in this repository. Consult the paper's Data Availability Statement for research data access. This repository is a documentation companion, not an independently executable replication package.
+The sample workbook, selected workflow screenshots and manuscript figures are supplementary materials for the published article. Executable UiPath XAML files, project dependencies and the complete experimental datasets are not distributed here. Consult the manuscript for the experimental methodology and data availability. The sample workbook and images are pending upload.
 
 ## Citation and reuse
 
 Nandam, S., & Paternina-Arboleda, C. D. (2026). A Lightweight Robotic Process Automation Framework for Financial Analytics in Spreadsheet-Centric SMEs. *Information*, 17(5), 468. https://doi.org/10.3390/info17050468
 
-The article is published under CC BY. No separate software license is asserted.
+The article is published under CC BY. See the article for reuse terms.
