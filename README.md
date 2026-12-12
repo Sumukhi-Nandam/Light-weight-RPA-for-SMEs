@@ -4,7 +4,7 @@
 
 [![Publication DOI](https://img.shields.io/badge/DOI-10.3390%2Finfo17050468-blue)](https://doi.org/10.3390/info17050468)
 
-Research companion to *A Lightweight Robotic Process Automation Framework for Financial Analytics in Spreadsheet-Centric SMEs*, by Sumukhi Nandam and Carlos D. Paternina-Arboleda, San Diego State University. Published in *Information*, 17(5), 468, on May 12, 2026.
+*A Lightweight Robotic Process Automation Framework for Financial Analytics in Spreadsheet-Centric SMEs*, by Sumukhi Nandam and Carlos D. Paternina-Arboleda, San Diego State University. Published in *Information*, 17(5), 468, on May 12, 2026.
 
 ## Overview
 
