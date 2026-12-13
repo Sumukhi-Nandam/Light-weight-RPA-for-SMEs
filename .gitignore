@@ -1,5 +1,8 @@
+# Local system files
 .DS_Store
 Thumbs.db
+
+# Temporary workbooks and local configuration
 ~$*.xlsx
 .env
 *.log
