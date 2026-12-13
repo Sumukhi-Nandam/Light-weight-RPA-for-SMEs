@@ -1,6 +1,6 @@
 # Sample dataset
 
-The prepared sample workbook, SME_RPA_Profit_Loss_Dataset.xlsx, contains one worksheet (sheet1), 300 populated transaction records and nine columns. Dates span February 15 to December 11, 2026. Categories: Bakery, Beverages, Dairy, Groceries, Personal Care and Snacks.
+The [sample workbook](SME_RPA_Profit_Loss_Dataset.xlsx) contains one worksheet (sheet1), 300 populated transaction records and nine columns. Dates span February 15 to December 11, 2026. Categories: Bakery, Beverages, Dairy, Groceries, Personal Care and Snacks.
 
 | Field | Description |
 | --- | --- |
